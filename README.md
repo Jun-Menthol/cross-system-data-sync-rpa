@@ -45,22 +45,11 @@
 | 日志 | 影刀内置日志 + 文件日志 |
 | 版本控制 | Git / GitHub |
 
-## 📁 目录说明
+## 🖥️ 在线体验
 
-```
-├── 主流程.flow          # 影刀流程文件
-├── source_data.xlsx     # 源数据模板（含测试数据）
-├── target_data.xlsx     # 目标数据模板（含同步状态列）
-├── error_log.xlsx       # 错误日志
-└── docs/                # 文档与截图
-```
+点击下方链接即可在影刀中查看或运行此流程：
 
-## 🔧 如何运行
-
-1. 安装影刀RPA
-2. 打开 `主流程.flow`
-3. 配置源文件和目标文件路径
-4. 点击“运行”
+([跨系统数据同步机器人 - 影刀分享链接](https://api.winrobot360.com/redirect/robot/share?inviteKey=2d7eae81dda14d98))
 
 ## 📊 测试结果
 
